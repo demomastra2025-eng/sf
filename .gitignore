@@ -1,0 +1,30 @@
+.DS_Store
+.localized
+.vscode/
+
+# Env files
+.env
+.env.local
+**/.env
+**/.env.local
+
+# Node/Next
+**/node_modules/
+**/.next/
+**/out/
+**/.turbo/
+**/.pnpm-store/
+
+# Python
+**/__pycache__/
+**/*.pyc
+.venv/
+
+# Local artifacts/docs
+*.pdf
+*.rtf
+
+# Keep only relevant projects at repo root
+agnosf/
+craftyAI/
+sf/
